@@ -1,0 +1,5 @@
+{
+  "name": "Ayasya WA Gateway UI",
+  "description": "A modern, responsive frontend for Ayasya Whatsapp Gateway with AI-powered message composition and real-time device management.",
+  "requestFramePermissions": []
+}
